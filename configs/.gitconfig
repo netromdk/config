@@ -1,7 +1,7 @@
 [user]
-	name = Morten Kristensen
-	email = me@mortens.dev
-	signingkey = 8FAC7FAB93A70671249172E0BC1A685B5D4DA837!
+	name = netrom
+	email = me@regnar.dev
+	signingkey = B3A8C8AE7E1581113F5DE643EACB064D50074D7F!
 [core]
 	editor = emacs
 [color]
