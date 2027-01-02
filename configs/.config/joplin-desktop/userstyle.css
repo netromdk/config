@@ -1,0 +1,71 @@
+:root {
+  --background-2: #0a150a;
+  --foreground-1: #00ff41;
+  --foreground-2: #00aa29;
+  --highlight-color: #00ff41;
+  --border-color: #004400;
+}
+
+body {
+  background-color: var(--background-2);
+  color: var(--foreground-1);
+  font-family: "Roboto", Avenir, Arial, sans-serif !important;
+}
+
+blockquote {
+  margin: 1.5em;
+  padding: 1em;
+  border-radius: 6px;
+  border-left: 4px solid var(--foreground-1);
+  color: var(--foreground-2) !important;
+}
+
+strike, s {
+  opacity: 0.5 !important;
+}
+
+mark {
+  background: var(--highlight-color);
+  color: #000000;
+  padding: 2px 4px;
+}
+
+a {
+  color: var(--foreground-2);
+  opacity: 1;
+  text-decoration: underline;
+}
+
+hr {
+  border: none;
+  border-bottom: 1px solid var(--border-color) !important;
+  margin: 2.5em 0 !important;
+}
+
+h1 {
+  border-color: var(--border-color) !important;
+}
+
+.inline-code {
+  border-color: var(--foreground-2);
+  background: var(--background-2);
+  color: var(--foreground-2);
+}
+
+table th {
+  background: var(--selected-color) !important;
+  color: var(--foreground-1) !important;
+  font-weight: bold !important;
+  border: 1px solid var(--border-color) !important;
+  border-bottom: 2px solid var(--border-color) !important;
+}
+
+table td {
+  background: var(--background-2) !important;
+  color: var(--foreground-1) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+.math-inline {
+  color: var(--foreground-2) !important;
+}

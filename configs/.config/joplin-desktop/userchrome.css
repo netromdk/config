@@ -1,0 +1,163 @@
+:root {
+  --background-1: #000000;
+  --background-2: #0a150a;
+  --background-3: #0b150a;
+  --foreground-1: #00ff41;
+  --foreground-2: #00aa29;
+  --highlight-color: #00ff41;
+  --selected-color: #002d0a;
+  --hover-bg-color: #002d0a;
+  --neutral-color: #005a15;
+  --success-color: #00ff41;
+  --warning-color: #ccff00;
+  --danger-color: #ff3333;
+  --border-color: #004400;
+  --scrollbar-color: #002d0a;
+  --scrollbar-hover-color: #005a15;
+
+  /* Override variables used by Joplin. */
+  --joplin-background-color-active3: var(--selected-color);
+  --joplin-background-color-active4: var(--selected-color);
+  --joplin-background-color-active5: var(--selected-color);
+  --joplin-background-color-hover2: var(--hover-bg-color);
+  --joplin-background-color-hover3: var(--hover-bg-color);
+  --joplin-background-color-hover4: var(--hover-bg-color);
+  --joplin-background-color-hover5: var(--hover-bg-color);
+  --joplin-background-color: var(--background-1);
+  --joplin-background-color2: var(--background-2);
+  --joplin-background-color3: var(--background-2);
+  --joplin-background-color4-dimmed: var(--background-2);
+  --joplin-background-color4: var(--background-2);
+  --joplin-background-color5: var(--background-2);
+  --joplin-background-hover: var(--hover-bg-color);
+  --joplin-border-color4: var(--border-color);
+  --joplin-color-active2: var(--foreground-1);
+  --joplin-color-bright2: var(--highlight-color);
+  --joplin-color-correct: var(--success-color);
+  --joplin-color-error: var(--danger-color);
+  --joplin-color-error2: var(--danger-color);
+  --joplin-color-faded: var(--neutral-color);
+  --joplin-color-faded2: var(--neutral-color);
+  --joplin-color-hover: var(--highlight-color);
+  --joplin-color-hover2: var(--highlight-color);
+  --joplin-color-hover3: var(--highlight-color);
+  --joplin-color-warn: var(--warning-color);
+  --joplin-color-warn-url: var(--warning-color);
+  --joplin-color-warn2: var(--warning-color);
+  --joplin-color-warn3: var(--warning-color);
+  --joplin-color: var(--foreground-1);
+  --joplin-color2: var(--foreground-1);
+  --joplin-color3: var(--foreground-1);
+  --joplin-color4: var(--foreground-1);
+  --joplin-color5: var(--foreground-1);
+  --joplin-divider-color: var(--border-color);
+  --joplin-focus-outline-color: var(--highlight-color);
+  --joplin-focus-outline-color-dimmed: var(--highlight-color);
+  --joplin-header-background-color: var(--background-2);
+  --joplin-highlighted-color: var(--highlight-color);
+  --joplin-icon-color: var(--foreground-1);
+  --joplin-mark-highlight-background-color: var(--neutral-color);
+  --joplin-odd-background-color: var(--background-1);
+  --joplin-raised-color: var(--foreground-2);
+  --joplin-raised-background-color: var(--background-1);
+  --joplin-scrollbar-thumb-color-hover: var(--scrollbar-hover-color);
+  --joplin-scrollbar-thumb-color-hover2: var(--scrollbar-hover-color);
+  --joplin-scrollbar-thumb-color: var(--scrollbar-color);
+  --joplin-scrollbar-thumb-color2: var(--scrollbar-color);
+  --joplin-search-marker-background-color: var(--neutral-color);
+  --joplin-selected-color: var(--selected-color);
+  --joplin-selected-color2: var(--selected-color);
+  --joplin-selected-divider-color: var(--selected-color);
+  --joplin-table-background-color: var(--background-2);
+  --joplin-text-selection-color: var(--foreground-2);
+  --joplin-url-color: var(--foreground-2);
+  --joplin-warning-background-color: var(--warning-color);
+}
+
+div.sidebar,
+.config-screen-settings-container,
+.note-title-wrapper,
+.editor-status-bar,
+.title-input,
+.note-title-info-group,
+.new-note-todo-buttons,
+.note-editor-viewer-row,
+.editor-toolbar,
+.rli-root,
+.button-bar
+{
+  background: var(--background-2) !important;
+}
+
+.new-note-todo-buttons span {
+  color: var(--foreground-1) !important;
+}
+
+input {
+  background: var(--background-2) !important;
+  color: var(--foreground-1) !important;
+  border: 1px solid var(--highlight-color);
+}
+
+.cm-line,
+.cm-content,
+.cm-blockQuote,
+div.cm-line .tok-link
+{
+  background: var(--background-2) !important;
+  color: var(--foreground-1) !important;
+}
+
+.cm-highlighted
+{
+  background: var(--highlight-color) !important;
+  color: #000000;
+}
+
+.cm-inlineCode {
+  border-color: var(--foreground-2) !important;
+  color: var(--foreground-2) !important;
+}
+
+.math-result {
+  color: var(--foreground-2) !important;
+}
+
+div.cm-line .tok-url {
+  background: var(--background-2) !important;
+  color: var(--foreground-2) !important;
+  text-decoration: underline;
+}
+
+.tag-label {
+  color: var(--foreground-1) !important;
+}
+
+.tag-list button {
+  background: var(--selected-color) !important;
+  color: var(--foreground-1) !important;
+}
+
+.cm-line.cm-activeLine {
+  background: var(--selected-color) !important;
+}
+
+table th {
+  background: var(--selected-color) !important;
+  color: var(--foreground-1) !important;
+  font-weight: bold !important;
+}
+
+table td {
+  background: var(--background-2) !important;
+  color: var(--foreground-1) !important;
+}
+
+.ͼ1i .cm-h1 {
+  font-weight: bold;
+  font-family: inherit;
+  padding-bottom: 0.2em;
+  font-size: 1.5em;
+  border-bottom: 1px solid var(--border-color) !important;
+  margin-right: 0.4em !important;
+}
